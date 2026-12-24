@@ -2,126 +2,62 @@
 
 ## Our Pledge
 
-We pledge to make our community welcoming, safe, and equitable for all.
+We are committed to building a welcoming, safe, and inclusive community where everyone is treated with dignity and respect, regardless of race, ethnicity, caste, age, disability, gender, sexual orientation, religion, nationality, socioeconomic status, education, or other personal characteristics.
 
-We are committed to fostering an environment that respects and promotes the dignity, rights, and contributions of all individuals, regardless of characteristics including race, ethnicity, caste, color, age, physical characteristics, neurodiversity, disability, sex or gender, gender identity or expression, sexual orientation, language, philosophy or religion, national or social origin, socio-economic position, level of education, or other status. The same privileges of participation are extended to everyone who participates in good faith and in accordance with this Covenant.
+## Our Standards
 
-## Encouraged Behaviors
+We encourage all community members to:
 
-While acknowledging differences in social norms, we all strive to meet our community's expectations for positive behavior. We also understand that our words and actions may be interpreted differently than we intend based on culture, background, or native language.
+- Be respectful, kind, and honest.
+- Welcome different perspectives and experiences.
+- Accept and provide constructive feedback.
+- Take responsibility for their actions.
+- Respect community guidelines and boundaries.
+- Help address harm and maintain a positive environment.
 
-With these considerations in mind, we agree to behave mindfully toward each other and act in ways that center our shared values, including:
+The following behaviors are not acceptable:
 
-1. **Respecting the purpose of our community**, our activities, and our ways of gathering.
-2. Engaging **kindly and honestly** with others.
-3. Respecting **different viewpoints** and experiences.
-4. **Taking responsibility** for our actions and contributions.
-5. Gracefully giving and accepting **constructive feedback**.
-6. Committing to **repairing harm** when it occurs.
-7. Behaving in other ways that promote and sustain the **well-being of our community**.
+- **Harassment:** Unwanted attention, intimidation, or violating personal boundaries.
+- **Personal attacks:** Insulting, demeaning, or discriminatory comments.
+- **Discrimination:** Stereotyping or targeting individuals based on personal characteristics.
+- **Inappropriate conduct:** Unwelcome sexual attention or behavior.
+- **Privacy violations:** Sharing private or confidential information without permission.
+- **Threats and endangerment:** Encouraging, threatening, or causing harm.
+- **Other harmful behavior:** Conduct that threatens community safety or well-being.
 
-## Restricted Behaviors
+We also prohibit:
 
-We agree to restrict the following behaviors in our community. Instances, threats, and promotion of these behaviors are violations of this Code of Conduct.
-
-1. **Harassment.** Violating explicitly expressed boundaries or engaging in unnecessary personal attention after any clear request to stop.
-2. **Character attacks.** Making insulting, demeaning, or pejorative comments directed at a community member or group of people.
-3. **Stereotyping or discrimination.** Characterizing anyone's personality or behavior on the basis of immutable identities or traits.
-4. **Sexualization.** Behaving in a way that would generally be considered inappropriately intimate in the context or purpose of the community.
-5. **Violating confidentiality.** Sharing or acting on someone's personal or private information without their permission.
-6. **Endangerment.** Causing, encouraging, or threatening violence or other harm toward any person or group.
-7. Behaving in other ways that **threaten the well-being** of our community.
-
-## Other Restrictions
-
-1. **Misleading identity.** Impersonating someone else for any reason, or pretending to be someone else to evade enforcement actions.
-2. **Failing to credit sources.** Not properly crediting the sources of content you contribute.
-3. **Promotional materials.** Sharing marketing or other commercial content in a way that is outside the norms of the community.
-4. **Irresponsible communication.** Failing to responsibly present content which includes, links to, or describes any other restricted behaviors.
+- Impersonation or misleading identity.
+- Using contributions without properly crediting their sources.
+- Unsolicited or inappropriate commercial promotion.
+- Irresponsible sharing of content that promotes restricted behavior.
 
 ## Reporting an Issue
 
-Tensions can occur between community members even when they are trying their best to collaborate. Not every conflict represents a Code of Conduct violation, and this Code of Conduct reinforces encouraged behaviors and norms that can help avoid conflicts and minimize harm.
+For general questions, open an issue in the repository. For confidential Code of Conduct reports, contact **compliance@solvospace.com**.
 
-When an incident does occur, it is important to report it promptly. For general, non-sensitive questions, feel free to open an issue on this repository. Because Code of Conduct reports need to stay confidential, please instead send an email to **compliance@solvospace.com**.
+Community Moderators will review reports, investigate incidents, and handle enforcement privately while respecting the safety and confidentiality of everyone involved.
 
-Community Moderators take reports of violations seriously and will make every effort to respond in a timely manner. They will investigate all reports of Code of Conduct violations, reviewing messages, logs, and recordings, or interviewing witnesses and other participants.
+## Enforcement
 
-Community Moderators will keep investigations and enforcement actions as transparent as possible while prioritizing safety and confidentiality. To honor these values, enforcement actions are carried out in private with the involved parties, but communicating to the whole community may be part of a mutually agreed-upon resolution.
+Depending on the severity and circumstances, Community Moderators may apply the following measures:
 
-## Addressing and Repairing Harm
+1. **Warning:** A private written warning and an opportunity to correct the behavior.
+2. **Limited Activities:** Temporary restrictions on specific interactions or communication channels.
+3. **Temporary Suspension:** Removal of participation privileges for a defined period, potentially with conditions for returning.
+4. **Permanent Ban:** Removal of access to community spaces, tools, and communication channels.
 
-If an investigation by the Community Moderators finds that this Code of Conduct has been violated, the following enforcement ladder may be used to determine how best to repair harm, based on the incident's impact on the individuals involved and the community as a whole. Depending on the severity of a violation, lower rungs on the ladder may be skipped.
-
-### 1. Warning
-
-**Event:**
-
-A violation involving a single incident or series of incidents.
-
-**Consequence:**
-
-A private, written warning from the Community Moderators.
-
-**Repair:**
-
-Examples of repair include a private written apology, acknowledgement of responsibility, and seeking clarification on expectations.
-
-### 2. Temporarily Limited Activities
-
-**Event:**
-
-A repeated instance of a violation that previously resulted in a warning, or the first instance of a more serious violation.
-
-**Consequence:**
-
-A private, written warning with a time-limited cooldown period designed to underscore the seriousness of the situation and give the community members involved time to process the incident. The cooldown period may be limited to particular communication channels or interactions with particular community members.
-
-**Repair:**
-
-Examples of repair may include making an apology, using the cooldown period to reflect on actions and impact, and being thoughtful about re-entering community spaces after the period is over.
-
-### 3. Temporary Suspension
-
-**Event:**
-
-A pattern of repeated violations that the Community Moderators have tried to address with warnings, or a single serious violation.
-
-**Consequence:**
-
-A private, written warning with conditions for return from suspension. In general, temporary suspensions give the person being suspended time to reflect upon their behavior and possible corrective actions.
-
-**Repair:**
-
-Examples of repair include respecting the spirit of the suspension, meeting the specified conditions for return, and being thoughtful about how to reintegrate with the community when the suspension is lifted.
-
-### 4. Permanent Ban
-
-**Event:**
-
-A pattern of repeated Code of Conduct violations that other steps on the ladder have failed to resolve, or a violation so serious that the Community Moderators determine there is no way to keep the community safe with this person as a member.
-
-**Consequence:**
-
-Access to all community spaces, tools, and communication channels is removed. In general, permanent bans should be rarely used, should have strong reasoning behind them, and should only be resorted to if working through other remedies has failed to change the behavior.
-
-**Repair:**
-
-There is no possible repair in cases of this severity.
-
-This enforcement ladder is intended as a guideline. It does not limit the ability of Community Moderators to use their discretion and judgment, in keeping with the best interests of our community.
+Enforcement may skip levels depending on the severity of a violation. Moderators will use their judgment in the best interests of the community.
 
 ## Appeals
 
-If you believe an enforcement decision was made in error, you may request a review by contacting the compliance team at **compliance@solvospace.com**.
+Anyone who believes an enforcement decision was made in error may request a review by contacting **compliance@solvospace.com**.
 
-Appeals will be reviewed fairly and, where possible, by someone who was not directly involved in the original decision.
+Where possible, appeals will be reviewed by someone not involved in the original decision.
 
 ## Scope
 
-This Code of Conduct applies within all community spaces, and also applies when an individual is officially representing the community in public or other spaces.
-
-Examples of representing our community include using an official email address, posting via an official social media account, or acting as an appointed representative at an online or offline event.
+This Code of Conduct applies to all Solvospace community spaces, including repositories, discussions, issues, pull requests, and official communication channels. It also applies when individuals officially represent Solvospace in public or at events.
 
 ## Attribution
 
@@ -129,10 +65,6 @@ This Code of Conduct is adapted from the [Contributor Covenant, version 3.0](htt
 
 Contributor Covenant is stewarded by the Organization for Ethical Source and licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
-For answers to common questions about Contributor Covenant, see the [FAQ](https://www.contributor-covenant.org/faq).
+See the [FAQ](https://www.contributor-covenant.org/faq), [translations](https://www.contributor-covenant.org/translations), and [community resources](https://www.contributor-covenant.org/resources).
 
-[Translations](https://www.contributor-covenant.org/translations) are provided by the Contributor Covenant project.
-
-Additional enforcement and community guideline resources can be found in the [resources](https://www.contributor-covenant.org/resources).
-
-The enforcement ladder was inspired by the work of [Mozilla's code of conduct team](https://github.com/mozilla/inclusion).
+The enforcement approach was inspired by [Mozilla's Code of Conduct team](https://github.com/mozilla/inclusion).
