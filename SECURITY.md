@@ -1,17 +1,20 @@
-## Reporting Security Issues
+## Security Policy
 
-If you believe you have found a security vulnerability, please report 
-it to us privately. **Do not report security vulnerabilities through
-public GitHub issues.**
+At Solvospace, we take security seriously and are committed to keeping our projects and services secure. We appreciate responsible disclosure and value contributions that help improve our security.
 
-Please email your findings to security@solvospace.com. We will investigate
-all legitimate reports and do our best to quickly fix the problem.
+## Reporting a Vulnerability
 
-When reporting, please include:
+To report a security issue, please email us at [security@solvospace.com](mailto:security@solvospace.com).
 
-- A description of the vulnerability and its potential impact
-- Steps to reproduce the issue
-- Any relevant logs, screenshots, or proof-of-concept code
+When reporting a vulnerability, please include as many details as possible:
 
-We ask that you give us a reasonable amount of time to investigate and
-address the issue before making it public.
+- **Type of issue** (e.g., XSS, authentication bypass, privilege escalation).
+- **Affected project or component.**
+- **Affected version and location of the code** (file, branch, commit, or URL).
+- **Steps to reproduce** the vulnerability.
+- **Proof of concept or exploit code**, if available.
+- **Potential impact**, including how the vulnerability could be exploited.
+
+**Please do not report security vulnerabilities through public GitHub issues.**
+
+We appreciate responsible disclosure. Please avoid accessing or modifying other users' data during security testing and allow us reasonable time to investigate and address reported vulnerabilities before making them public.
